@@ -1,5 +1,7 @@
 # Local Inference
 
+- [Serve Llama 3.2 locally on Apple Silicon with Rapid-MLX](apple_silicon_rapid_mlx.md)
+
 ## Hugging face setup
 **Important Note**: Before running the inference, you'll need your Hugging Face access token, which you can get at your Settings page [here](https://huggingface.co/settings/tokens). Then run `huggingface-cli login` and copy and paste your Hugging Face access token to complete the login to make sure the scripts can download Hugging Face models if needed.
 
