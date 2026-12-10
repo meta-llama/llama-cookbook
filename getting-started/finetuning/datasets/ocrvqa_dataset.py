@@ -64,6 +64,13 @@ def tokenize_dialogs(dialogs, images, processor):
 
 
 def get_custom_dataset(dataset_config, processor, split, split_ratio=0.9):
+    if getattr(processor, "image_processor", None) is None:
+        raise ValueError(
+            "OCRVQA requires a vision processor. Select a vision model such as "
+            "meta-llama/Llama-3.2-11B-Vision-Instruct and use "
+            "--batching_strategy padding."
+        )
+
     # load_dataset will return DatasetDict that contains all the data in the train set
     dataset_dict = load_dataset("HuggingFaceM4/the_cauldron", name="ocrvqa")
     dataset = dataset_dict["train"]
