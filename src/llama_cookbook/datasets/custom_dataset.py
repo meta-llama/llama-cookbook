@@ -36,10 +36,8 @@ def get_custom_dataset(dataset_config, tokenizer, split: str):
         raise e
 
 def get_data_collator(dataset_processer,dataset_config):
-    if ":" in dataset_config.file:
-        module_path, func_name = dataset_config.file.split(":")
-    else:
-        module_path, func_name = dataset_config.file, "get_data_collator"
+    module_path = dataset_config.file.split(":", 1)[0]
+    func_name = "get_data_collator"
 
     if not module_path.endswith(".py"):
         raise ValueError(f"Dataset file {module_path} is not a .py file.")
