@@ -7,4 +7,4 @@ This software may be used and distributed according to the terms of the Llama Co
 
 This notebook will walk you through distilling model knowledge from Llama 4 into a smaller Llama 3.2 model using synthetic training data from Synthetic Data Kit.
 
-[View notebook](/getting-started/distillation/distillation.ipynb)
+[View notebook](distillation.ipynb)
