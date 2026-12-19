@@ -60,4 +60,4 @@ Before generating a blog post, you'll need to prepare your knowledge base by pop
 For more information on setting up a Qdrant collection, refer to the [`setup_qdrant_collection.py`](setup_qdrant_collection.py) script.
 
 ### Step 4: Run the Notebook 
-Once you've completed the previous steps, you can run the notebook to generate a technical blog post. Simply execute the cells in the [`Technical_Blog_Generator.ipynb`](Technical_Blog_Generator.ipynb) notebook, and it will guide you through the process of generating a high-quality blog post based on your technical documentation.
+Once you've completed the previous steps, you can run the notebook to generate a technical blog post. Simply execute the cells in the [`walkthrough.ipynb`](walkthrough.ipynb) notebook, and it will guide you through the process of generating a high-quality blog post based on your technical documentation.
