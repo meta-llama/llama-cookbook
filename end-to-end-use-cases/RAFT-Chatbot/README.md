@@ -215,7 +215,7 @@ False 70B_RAG_answers: <ANSWER>: The tokenizer used as the basis for the special
 ```
 Comparing interested question: What is the license under which the Llama Guard model and its weights are released?
 groud_truth:  The license is the same as Llama 3, which can be found in the LICENSE file and is accompanied by the Acceptable Use Policy.
-True all_data_RAG_answers: <ANSWER>: The license under which the Llama Guard model and its weights are released is the same as Llama 3, and the [LICENSE](../LICENSE) file contains more information about the license.
+True all_data_RAG_answers: <ANSWER>: The license under which the Llama Guard model and its weights are released is the same as Llama 3, and the [LICENSE](../../LICENSE) file contains more information about the license.
 False 70B_RAG_answers: <ANSWER>: The Llama Guard model and its weights are licensed under the Llama 2 Community license.
 ```
 
